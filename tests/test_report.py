@@ -166,7 +166,7 @@ class ReportTests(unittest.TestCase):
     def test_periods_and_fields_listings(self):
         code, out, _ = self.run_cli('periods')
         self.assertEqual(code, 0)
-        self.assertTrue(out.startswith('97 reporting periods'))
+        self.assertTrue(out.startswith('106 reporting periods'))
         self.assertIn('2026-03-09  2026-03-15', out)
         code, out, _ = self.run_cli('fields')
         for name in ('btc_held', 'usd_reserve', 'amount_usd', 'available_usd'):

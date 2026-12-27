@@ -1,0 +1,17 @@
+period_end,accession,check,status,stated,recomputed,diff,tolerance,note
+2026-11-08,0001193125-26-452693,avg_purchase_price,OK,79012,79054.1,-42.1,87.4,"tolerance = half the last printed digit of the aggregate / BTC, + rounding of the BTC count, + $1"
+2026-11-08,0001193125-26-452693,cost_basis_roll,OK,64160000000,64161900000,-1900000,10050000,
+2026-11-08,0001193125-26-452693,pref_buyback_roll,OK,560300000,560300000,0,100000,remaining authorization vs prior remaining + stated increase - preferred buybacks this period
+2026-11-08,0001193125-26-452693,atm_total,OK,283800000,283800000,0,250000,sum of per-instrument net proceeds vs the Total row (each cell rounded)
+2026-11-15,0001193125-26-462151,roll,OK,850849,850849,0,0,
+2026-11-15,0001193125-26-462151,continuity,OK,1,1,0,0,days from previous period end to this period start
+2026-11-15,0001193125-26-462151,avg_cost_basis,OK,75452,75454,-2,6.9,"stated avg cost vs aggregate purchase price / BTC held; tolerance = half the last printed digit of the aggregate / BTC held, plus $1 for the rounded average"
+2026-11-15,0001193125-26-462151,avg_purchase_price,OK,68887,68866,21,175.1,"tolerance = half the last printed digit of the aggregate / BTC, + rounding of the BTC count, + $1"
+2026-11-15,0001193125-26-462151,cost_basis_roll,OK,64200000000,64193400000,6600000,10050000,
+2026-11-15,0001193125-26-462151,pref_buyback_roll,OK,332200000,332200000,0,100000,remaining authorization vs prior remaining + stated increase - preferred buybacks this period
+2026-11-15,0001193125-26-462151,atm_total,OK,244700000,244700000,0,250000,sum of per-instrument net proceeds vs the Total row (each cell rounded)
+2026-11-22,0001193125-26-470961,roll,KNOWN_EXCEPTION,851305,851306,-1,0,"850,849 + 457 = 851,306; 8-K states 851,305"
+2026-11-22,0001193125-26-470961,continuity,OK,1,1,0,0,days from previous period end to this period start
+2026-11-22,0001193125-26-470961,avg_cost_basis,OK,75446,75448.9,-2.9,6.9,"stated avg cost vs aggregate purchase price / BTC held; tolerance = half the last printed digit of the aggregate / BTC held, plus $1 for the rounded average"
+2026-11-22,0001193125-26-470961,avg_purchase_price,OK,64898,64770.2,127.8,181.4,"tolerance = half the last printed digit of the aggregate / BTC, + rounding of the BTC count, + $1"
+2026-11-22,0001193125-26-470961,cost_basis_roll,OK,64230000000,64229600000,400000,10050000,

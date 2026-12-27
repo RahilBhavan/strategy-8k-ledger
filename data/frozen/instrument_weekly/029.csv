@@ -1,0 +1,17 @@
+accession,form,filed,doc_url,doc_role,period_start,period_end,ticker,action,program,currency,shares,notional_usd,amount_usd,available_usd,layout
+0001193125-26-462151,8-K,2026-11-16,https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm,8-K body,2026-11-09,2026-11-15,STRD,buyback,STRD Stock,USD,0,,0,,table
+0001193125-26-462151,8-K,2026-11-16,https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm,8-K body,2026-11-09,2026-11-15,STRF,buyback,STRF Stock,USD,0,,0,,table
+0001193125-26-462151,8-K,2026-11-16,https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm,8-K body,2026-11-09,2026-11-15,STRK,buyback,STRK Stock,USD,0,,0,,table
+0001193125-26-470961,8-K,2026-11-23,https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm,8-K body,2026-11-16,2026-11-22,MSTR,atm_sale,MSTR Stock,USD,1925676,,176700000,17915500000,table
+0001193125-26-470961,8-K,2026-11-23,https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm,8-K body,2026-11-16,2026-11-22,STRC,atm_sale,STRC Stock,USD,0,0,0,17510800000,table
+0001193125-26-470961,8-K,2026-11-23,https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm,8-K body,2026-11-16,2026-11-22,STRD,atm_sale,STRD Stock,USD,0,0,0,4014800000,table
+0001193125-26-470961,8-K,2026-11-23,https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm,8-K body,2026-11-16,2026-11-22,STRF,atm_sale,STRF Stock,USD,0,0,0,1619300000,table
+0001193125-26-470961,8-K,2026-11-23,https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm,8-K body,2026-11-16,2026-11-22,STRK,atm_sale,STRK Stock,USD,0,0,0,2100000000,table
+0001193125-26-470961,8-K,2026-11-23,https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm,8-K body,2026-11-16,2026-11-22,MSTR,buyback,MSTR Stock,USD,0,,0,,table
+0001193125-26-470961,8-K,2026-11-23,https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm,8-K body,2026-11-16,2026-11-22,STRC,buyback,STRC Stock,USD,2183747,,211800000,,table
+0001193125-26-470961,8-K,2026-11-23,https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm,8-K body,2026-11-16,2026-11-22,STRD,buyback,STRD Stock,USD,0,,0,,table
+0001193125-26-470961,8-K,2026-11-23,https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm,8-K body,2026-11-16,2026-11-22,STRF,buyback,STRF Stock,USD,0,,0,,table
+0001193125-26-470961,8-K,2026-11-23,https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm,8-K body,2026-11-16,2026-11-22,STRK,buyback,STRK Stock,USD,0,,0,,table
+0001193125-26-480940,8-K,2026-11-30,https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm,8-K body,2026-11-23,2026-11-29,MSTR,atm_sale,MSTR Stock,USD,254144,,22800000,17892800000,table
+0001193125-26-480940,8-K,2026-11-30,https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm,8-K body,2026-11-23,2026-11-29,STRC,atm_sale,STRC Stock,USD,0,0,0,17510800000,table
+0001193125-26-480940,8-K,2026-11-30,https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm,8-K body,2026-11-23,2026-11-29,STRD,atm_sale,STRD Stock,USD,0,0,0,4014800000,table

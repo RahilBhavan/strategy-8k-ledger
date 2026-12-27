@@ -1,0 +1,6 @@
+accession,form,filed,doc_url,doc_role,period_start,period_end,ticker,action,program,currency,shares,notional_usd,amount_usd,available_usd,layout
+0001193125-26-504333,8-K,2026-12-21,https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm,8-K body,2026-12-14,2026-12-20,MSTR,buyback,MSTR Stock,USD,0,,0,,table
+0001193125-26-504333,8-K,2026-12-21,https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm,8-K body,2026-12-14,2026-12-20,STRC,buyback,STRC Stock,USD,3530104,,328300000,,table
+0001193125-26-504333,8-K,2026-12-21,https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm,8-K body,2026-12-14,2026-12-20,STRD,buyback,STRD Stock,USD,0,,0,,table
+0001193125-26-504333,8-K,2026-12-21,https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm,8-K body,2026-12-14,2026-12-20,STRF,buyback,STRF Stock,USD,0,,0,,table
+0001193125-26-504333,8-K,2026-12-21,https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm,8-K body,2026-12-14,2026-12-20,STRK,buyback,STRK Stock,USD,0,,0,,table

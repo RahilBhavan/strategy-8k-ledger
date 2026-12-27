@@ -65,9 +65,9 @@ class FrozenSourceReview(unittest.TestCase):
             manifest.write_bytes(Path(edgar.MANIFEST).read_bytes())
             with patch.object(edgar, 'RAW', str(raw)), patch.object(edgar, 'MANIFEST', str(manifest)), \
                     patch.object(edgar, 'client', side_effect=AssertionError('network forbidden')):
-                self.assertEqual(freeze.hydrate(), 184)
+                self.assertEqual(freeze.hydrate(), 198)
                 before = {p.relative_to(raw): p.read_bytes() for p in raw.rglob('*') if p.is_file()}
-                self.assertEqual(freeze.hydrate(), 184)
+                self.assertEqual(freeze.hydrate(), 198)
                 self.assertEqual(before, {p.relative_to(raw): p.read_bytes() for p in raw.rglob('*') if p.is_file()})
 
 

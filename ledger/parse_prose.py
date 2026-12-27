@@ -82,7 +82,8 @@ def prose(text, what):
 
 MONEY = r'\$([\d,.]+) (million|billion)'
 BAL_ONE = rf'As of ({DATE}), the balance of the USD Reserve (?:is|was) {MONEY}'
-BAL_TWO = rf'As of ({DATE}), the balances of the USD Reserve and USD Cash were {MONEY} and {MONEY}'
+BAL_TWO = (rf'As of ({DATE}), (?:after giving effect to the reallocation, )?'
+           rf'the balances of the USD Reserve and USD Cash were {MONEY} and {MONEY}')
 BAL_ITEM = rf'USD (Reserve|Cash): {MONEY}'
 
 

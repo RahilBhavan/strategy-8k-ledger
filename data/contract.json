@@ -1,12 +1,12 @@
 {
   "schema_version": "1.1.0",
-  "snapshot_as_of": "2026-10-21",
-  "latest_filing_date": "2026-10-19",
-  "latest_period_end": "2026-10-18",
+  "snapshot_as_of": "2026-12-26",
+  "latest_filing_date": "2026-12-21",
+  "latest_period_end": "2026-12-20",
   "tables": {
     "weekly": {
-      "sha256": "0387d872ad0dc08791e4202b1fb50ce1fceda0ae91ea90a6567d43cd84aeb1f8",
-      "rows": 97,
+      "sha256": "9f33f501030cea7c003fa5838c2431d479d43695310587aefaae4d91d6629710",
+      "rows": 106,
       "columns": [
         "accession",
         "form",
@@ -40,8 +40,8 @@
       ]
     },
     "instrument_weekly": {
-      "sha256": "66c17c2956cf8ce346786301ecd3ea79053936499da75d62a7bc559cd55f0a9c",
-      "rows": 432,
+      "sha256": "d57ac8ce3415cb518c7159aa81ec458235fe56206f708e29b0d3cc3ebd281626",
+      "rows": 517,
       "columns": [
         "accession",
         "form",
@@ -62,8 +62,8 @@
       ]
     },
     "filings": {
-      "sha256": "7ca1aa1c344809172ac3f36a5e769dd75d8673c0a76c9b3b16872007e8d829ab",
-      "rows": 147,
+      "sha256": "2792c310382df627910bec9fc3ef68ac748474cacb924a1544340c349cd9080a",
+      "rows": 160,
       "columns": [
         "accession",
         "form",
@@ -77,8 +77,8 @@
       ]
     },
     "share_anchors": {
-      "sha256": "19d6bfdfb26e17d5ba9d6d75df7f843455697619db8f5373fc222cab707d49bc",
-      "rows": 8,
+      "sha256": "8411850e633da34d88fe429f00f30065beea9db243113ec6cbd0892c44f56a0a",
+      "rows": 9,
       "columns": [
         "as_of",
         "class_a",
@@ -92,8 +92,8 @@
       ]
     },
     "sats_per_share": {
-      "sha256": "e8467fbe294edb970203c5143520d084583ff4e1c2db2552800f79dd68205253",
-      "rows": 92,
+      "sha256": "20bac140db3eb0f5a68ad7c4524b16331d1e07ce038bb1b1aa43e7fb26a871b7",
+      "rows": 101,
       "columns": [
         "period_end",
         "btc_held",
@@ -119,8 +119,8 @@
       ]
     },
     "cover_sats": {
-      "sha256": "1cf39ad5c8e2b2fdf5d6be43ad1b283fa24cc40ee6fe7973155364d4374c0532",
-      "rows": 6,
+      "sha256": "9798aa6c4de6ae5ed77608b205d8442055c3ccba7c3a99054c2596de36ec0f82",
+      "rows": 7,
       "columns": [
         "share_as_of",
         "share_form",
@@ -140,8 +140,8 @@
       ]
     },
     "checks": {
-      "sha256": "0bad0e75296f86720417430d7db3551b9180ad2784c639b4db78e111e7e6603f",
-      "rows": 545,
+      "sha256": "e25af830eecf769e72cb5084370d1c6cfc9fa3f4906416dbfcd70dbea6aef3cf",
+      "rows": 606,
       "columns": [
         "period_end",
         "accession",
@@ -155,8 +155,8 @@
       ]
     },
     "manifest": {
-      "sha256": "4d3f660575021a2598216512347570bee6679e999e6de3c056905ddf48749e83",
-      "rows": 184,
+      "sha256": "b2ade82742e070d1c51fe74c83196f26c86eb9a296ab26961fb9ac52eb2cbaac",
+      "rows": 198,
       "columns": [
         "path",
         "url",
@@ -168,7 +168,7 @@
   },
   "source_archive": {
     "path": "data/sources/sec-sources.zip",
-    "sha256": "e2905e3c455918af3c8df7b55892ef4a5e1ba629d1ee5408292967a3e22a3cbc",
-    "resources": 184
+    "sha256": "741e062fced249d23f6b4e16df18d0990e275f877d80c2d389eb2eaf60a74557",
+    "resources": 198
   }
 }

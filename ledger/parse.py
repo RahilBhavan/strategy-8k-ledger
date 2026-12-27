@@ -115,10 +115,12 @@ def parse_document(html_text, what):
             if w.get('btc_acquired') is None:
                 w['btc_acquired'] = Decimal(0)
 
-    if m := re.search(rf'between ({DATE}) and ({DATE}),[^.]*?did not sell any shares under its at-the-market offering '
+    if m := re.search(rf'(?:between ({DATE}) and ({DATE})|from ({DATE}) to ({DATE})),[^.]*?'
+                      r'did not sell any shares under its at-the-market offering '
                       r'programs?(?! for)', text):
-        if iso(m.group(2)) in weeks:
-            weeks[iso(m.group(2))]['atm_no_sales_stated'] = True
+        end = iso(m.group(2) or m.group(4))
+        if end in weeks:
+            weeks[end]['atm_no_sales_stated'] = True
     weekly = {e: w for e, w in weeks.items() if w.get('btc_held') is not None}
     if not weekly:
         if weeks or inst:

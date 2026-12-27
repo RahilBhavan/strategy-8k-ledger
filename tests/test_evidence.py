@@ -27,6 +27,19 @@ class EvidenceTests(unittest.TestCase):
             span = evidence.cite(row, 'btc_held')['lines']
             self.assertTrue(any(f"{int(row['btc_held']):,}" in line['text'] for line in span), row)
 
+    def test_new_prose_disclosures_have_values_and_source_text(self):
+        weeks = {r['period_end']: r for r in build.read('weekly.csv')}
+        for end, field, expected, phrase in (
+            ('2026-10-25', 'atm_no_sales_stated', 'true', 'did not sell any shares'),
+            ('2026-10-25', 'atm_net_proceeds_usd', '0', 'did not sell any shares'),
+            ('2026-11-22', 'usd_reserve', '3730000000', '$3.73 billion'),
+            ('2026-11-22', 'usd_cash', '1090000000', '$1.09 billion'),
+        ):
+            with self.subTest(end=end, field=field):
+                self.assertEqual(weeks[end][field], expected)
+                span = evidence.cite(weeks[end], field)['lines']
+                self.assertTrue(any(phrase in line['text'] for line in span))
+
     def test_latest_week_all_economic_fields_have_source_sections(self):
         row = build.read('weekly.csv')[-1]
         fields = build.WEEK_FIELDS[9:]

@@ -5,7 +5,7 @@
   "latest_period_end": "2026-12-20",
   "tables": {
     "weekly": {
-      "sha256": "da731950e6233e947dd35483d0273fce0a3bdf33a7199bd5136ce86ff90cc785",
+      "sha256": "9f33f501030cea7c003fa5838c2431d479d43695310587aefaae4d91d6629710",
       "rows": 106,
       "columns": [
         "accession",

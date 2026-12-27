@@ -1,4 +1,5 @@
 import csv
+from datetime import date, timedelta
 import hashlib
 from pathlib import Path
 import tempfile
@@ -8,6 +9,24 @@ from ledger import build, edgar, evidence, freeze, chart
 
 
 class EvidenceTests(unittest.TestCase):
+    def test_december_extension_preserves_october_and_cites_each_week(self):
+        # Prefix hashes from the October snapshot contract, including headers.
+        for table, count, digest in (
+            ('weekly', 97, '0387d872ad0dc08791e4202b1fb50ce1fceda0ae91ea90a6567d43cd84aeb1f8'),
+            ('instrument_weekly', 432, '66c17c2956cf8ce346786301ecd3ea79053936499da75d62a7bc559cd55f0a9c'),
+        ):
+            lines = (freeze.ROOT / 'data' / (table + '.csv')).read_bytes().splitlines(keepends=True)
+            self.assertEqual(hashlib.sha256(b''.join(lines[:count+1])).hexdigest(), digest)
+        weeks = build.read('weekly.csv')[97:]
+        self.assertEqual([r['period_end'] for r in weeks],
+                         [str(date(2026, 10, 25) + timedelta(weeks=i)) for i in range(9)])
+        self.assertEqual(weeks[-1]['accession'], '0001193125-26-504333')
+        filings = {r['accession']: r for r in edgar.filings()}
+        for row in weeks:
+            self.assertEqual(row['doc_url'], filings[row['accession']]['url'])
+            span = evidence.cite(row, 'btc_held')['lines']
+            self.assertTrue(any(f"{int(row['btc_held']):,}" in line['text'] for line in span), row)
+
     def test_latest_week_all_economic_fields_have_source_sections(self):
         row = build.read('weekly.csv')[-1]
         fields = build.WEEK_FIELDS[9:]
@@ -63,8 +82,8 @@ class EvidenceTests(unittest.TestCase):
                     freeze.hydrate()
 
     def test_hydrate_all_real_hashes_and_retry_idempotence(self):
-        self.assertEqual(freeze.hydrate(), 184)
-        self.assertEqual(freeze.hydrate(), 184)
+        self.assertEqual(freeze.hydrate(), 198)
+        self.assertEqual(freeze.hydrate(), 198)
 
     def test_chart_sats_have_only_filed_denominators(self):
         weeks = build.read('weekly.csv')
@@ -78,14 +97,14 @@ class EvidenceTests(unittest.TestCase):
         weeks, anchors = build.read('weekly.csv'), build.read('share_anchors.csv')
         rows = chart.cover_sats(weeks, anchors)
         self.assertEqual([r['share_as_of'] for r in rows],
-                         ['2025-05-02', '2025-07-31', '2025-10-30', '2026-02-13', '2026-04-26', '2026-07-24'])
+                         ['2025-05-02', '2025-07-31', '2025-10-30', '2026-02-13', '2026-04-26', '2026-07-24', '2026-10-25'])
         for r in rows:
             with self.subTest(share_as_of=r['share_as_of']):
                 self.assertLessEqual(r['before_period_end'], r['share_as_of'])
                 self.assertLess(r['share_as_of'], r['after_period_end'])
                 self.assertEqual(r['after_btc_sold'], '0')
                 self.assertLessEqual(float(r['sats_low']), float(r['sats_high']))
-        last = rows[-1]
+        last = next(r for r in rows if r['share_as_of'] == '2026-07-24')
         self.assertEqual((last['basic_shares'], last['share_accession'], last['btc_held_before'], last['sats_low'],
                           last['sats_high']), ('384225751', '0001050446-26-000044', '843775', '219603.97', '219603.97'))
         self.assertEqual(rows, build.read('cover_sats.csv'))

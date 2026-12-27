@@ -28,6 +28,9 @@ KNOWN = {
                                       '$46.10B: the stated figures disagree by about $0.6M beyond print precision',
     ('continuity', '2025-09-01'): '8-K filed 2025-09-02 covers Aug 26 - Sep 1; the prior 8-K covered Aug 18-24, so '
                                   'Aug 25 falls in neither stated period. Holdings still roll (no unreported BTC).',
+    ('roll', '2026-11-01'): '848,517 + 811 = 849,328; 8-K states 849,327',
+    ('roll', '2026-11-08'): '849,327 + 1,036 = 850,363; 8-K states 850,364',
+    ('roll', '2026-11-22'): '850,849 + 457 = 851,306; 8-K states 851,305',
 }
 
 
@@ -44,6 +47,9 @@ KNOWN_VALUES = {
     ('roll', '2026-08-02'): ('842138', '842137', '0'),
     ('roll', '2026-08-09'): ('840447', '840448', '0'),
     ('roll', '2026-09-27'): ('847666', '847665', '0'),
+    ('roll', '2026-11-01'): ('849327', '849328', '0'),
+    ('roll', '2026-11-08'): ('850364', '850363', '0'),
+    ('roll', '2026-11-22'): ('851305', '851306', '0'),
 }
 
 def d(v):

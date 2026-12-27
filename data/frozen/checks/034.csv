@@ -1,2 +1,17 @@
 period_end,accession,check,status,stated,recomputed,diff,tolerance,note
 2026-10-18,0001193125-26-424688,atm_total,OK,22000000,22000000,0,250000,sum of per-instrument net proceeds vs the Total row (each cell rounded)
+2026-10-25,0001193125-26-431146,roll,OK,848517,848517,0,0,
+2026-10-25,0001193125-26-431146,continuity,OK,1,1,0,0,days from previous period end to this period start
+2026-10-25,0001193125-26-431146,avg_cost_basis,OK,75446,75449.3,-3.3,6.9,"stated avg cost vs aggregate purchase price / BTC held; tolerance = half the last printed digit of the aggregate / BTC held, plus $1 for the rounded average"
+2026-10-25,0001193125-26-431146,cost_basis_roll,OK,64020000000,64020000000,0,10000000,
+2026-10-25,0001193125-26-431146,pref_buyback_roll,OK,956800000,955100000,1700000,5050000,remaining authorization vs prior remaining + stated increase - preferred buybacks this period
+2026-11-01,0001193125-26-442707,roll,KNOWN_EXCEPTION,849327,849328,-1,0,"848,517 + 811 = 849,328; 8-K states 849,327"
+2026-11-01,0001193125-26-442707,continuity,OK,1,1,0,0,days from previous period end to this period start
+2026-11-01,0001193125-26-442707,avg_cost_basis,OK,75451,75448,3,6.9,"stated avg cost vs aggregate purchase price / BTC held; tolerance = half the last printed digit of the aggregate / BTC held, plus $1 for the rounded average"
+2026-11-01,0001193125-26-442707,avg_purchase_price,OK,80846,80764.5,81.5,112.5,"tolerance = half the last printed digit of the aggregate / BTC, + rounding of the BTC count, + $1"
+2026-11-01,0001193125-26-442707,cost_basis_roll,OK,64080000000,64085500000,-5500000,10050000,
+2026-11-01,0001193125-26-442707,pref_buyback_roll,OK,748600000,748600000,0,100000,remaining authorization vs prior remaining + stated increase - preferred buybacks this period
+2026-11-01,0001193125-26-442707,atm_total,OK,164000000,164000000,0,250000,sum of per-instrument net proceeds vs the Total row (each cell rounded)
+2026-11-08,0001193125-26-452693,roll,KNOWN_EXCEPTION,850364,850363,1,0,"849,327 + 1,036 = 850,363; 8-K states 850,364"
+2026-11-08,0001193125-26-452693,continuity,OK,1,1,0,0,days from previous period end to this period start
+2026-11-08,0001193125-26-452693,avg_cost_basis,OK,75456,75450,6,6.9,"stated avg cost vs aggregate purchase price / BTC held; tolerance = half the last printed digit of the aggregate / BTC held, plus $1 for the rounded average"

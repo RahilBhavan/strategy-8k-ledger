@@ -162,8 +162,8 @@ class Outputs(unittest.TestCase):
     def test_range_and_unique_weeks(self):
         ends = [w['period_end'] for w in self.weeks]
         self.assertEqual(len(ends), len(set(ends)))
-        self.assertEqual((ends[0], ends[-1]), ('2025-01-05', '2026-10-18'))
-        self.assertEqual(len(self.weeks), 97)
+        self.assertEqual((ends[0], ends[-1]), ('2025-01-05', '2026-12-20'))
+        self.assertEqual(len(self.weeks), 106)
 
     def test_every_row_carries_provenance_and_cached_bytes_match(self):
         manifest = {r['url']: r for r in csv.DictReader(slurp(edgar.MANIFEST).splitlines())}
@@ -185,10 +185,10 @@ class Checks(unittest.TestCase):
         res = checks.run()
         self.assertEqual([r for r in res if r['status'] == 'BREAK'], [])
         rolls = [r for r in res if r['check'] == 'roll']
-        self.assertEqual(len(rolls), 96)
+        self.assertEqual(len(rolls), 105)
         for r in rolls:
             self.assertLessEqual(abs(r['diff']), 1)  # every exception is a 1 BTC rounding residual
-        self.assertEqual(sum(r['status'] == 'KNOWN_EXCEPTION' for r in rolls), 9)
+        self.assertEqual(sum(r['status'] == 'KNOWN_EXCEPTION' for r in rolls), 12)
 
     def test_roll_flags_an_injected_missing_purchase(self):
         weeks = build.read('weekly.csv')
@@ -201,7 +201,7 @@ class Checks(unittest.TestCase):
 
     def test_stated_avg_cost_recomputes(self):
         w = build.read('weekly.csv')[-1]
-        self.assertAlmostEqual(float(D(w['btc_cost_basis_usd']) / D(w['btc_held'])), 75446, delta=6)
+        self.assertAlmostEqual(float(D(w['btc_cost_basis_usd']) / D(w['btc_held'])), 75340, delta=6)
 
 
 class SharesAndDiff(unittest.TestCase):
@@ -211,17 +211,17 @@ class SharesAndDiff(unittest.TestCase):
 
     def test_roll_forward_misses_are_small(self):
         _, est, res = shares.run()
-        self.assertEqual(len(res), 6)
+        self.assertEqual(len(res), 7)
         for r in res:
             self.assertLess(abs(r['miss_pct']), 2, r)
-        self.assertEqual(est[-1]['period_end'], '2026-10-18')
+        self.assertEqual(est[-1]['period_end'], '2026-12-20')
 
     def test_diff_latest(self):
         out = diff.diff()
-        self.assertIn('848,250 -> 848,517 BTC (+267)', out)
-        self.assertIn('roll check    848,250 + 267 - 0 = 848,517; stated 848,517 OK', out)
-        self.assertIn('STRC  1,938,780 shares for $193.1M', out)
-        self.assertRegex(out, re.escape('USD Reserve   $4.88B -> $4.83B'))
+        self.assertIn('853,500 -> 855,000 BTC (+1,500)', out)
+        self.assertIn('roll check    853,500 + 1,500 - 0 = 855,000; stated 855,000 OK', out)
+        self.assertIn('STRC  3,530,104 shares for $328.3M', out)
+        self.assertRegex(out, re.escape('USD Reserve   $3.68B -> $3.66B'))
 
 
 if __name__ == '__main__':

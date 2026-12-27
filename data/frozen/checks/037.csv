@@ -1,0 +1,15 @@
+period_end,accession,check,status,stated,recomputed,diff,tolerance,note
+2026-12-13,0001193125-26-495265,roll,OK,853500,853500,0,0,
+2026-12-13,0001193125-26-495265,continuity,OK,1,1,0,0,days from previous period end to this period start
+2026-12-13,0001193125-26-495265,avg_cost_basis,OK,75392,75395.4,-3.4,6.9,"stated avg cost vs aggregate purchase price / BTC held; tolerance = half the last printed digit of the aggregate / BTC held, plus $1 for the rounded average"
+2026-12-13,0001193125-26-495265,avg_purchase_price,OK,47590,47600,-10,148.6,"tolerance = half the last printed digit of the aggregate / BTC, + rounding of the BTC count, + $1"
+2026-12-13,0001193125-26-495265,cost_basis_roll,OK,64350000000,64343800000,6200000,10050000,
+2026-12-13,0001193125-26-495265,pref_buyback_roll,OK,1290000000,1293400000,-3400000,5050000,remaining authorization vs prior remaining + stated increase - preferred buybacks this period
+2026-12-13,0001193125-26-495265,atm_total,OK,364900000,364900000,0,250000,sum of per-instrument net proceeds vs the Total row (each cell rounded)
+2026-12-20,0001193125-26-504333,roll,OK,855000,855000,0,0,
+2026-12-20,0001193125-26-504333,continuity,OK,1,1,0,0,days from previous period end to this period start
+2026-12-20,0001193125-26-504333,avg_cost_basis,OK,75340,75345,-5,6.8,"stated avg cost vs aggregate purchase price / BTC held; tolerance = half the last printed digit of the aggregate / BTC held, plus $1 for the rounded average"
+2026-12-20,0001193125-26-504333,avg_purchase_price,OK,45551,45533.3,17.7,49.5,"tolerance = half the last printed digit of the aggregate / BTC, + rounding of the BTC count, + $1"
+2026-12-20,0001193125-26-504333,cost_basis_roll,OK,64420000000,64418300000,1700000,10050000,
+2026-12-20,0001193125-26-504333,pref_buyback_roll,OK,965100000,961700000,3400000,5050000,remaining authorization vs prior remaining + stated increase - preferred buybacks this period
+2026-12-20,0001193125-26-504333,atm_total,OK,629500000,629500000,0,250000,sum of per-instrument net proceeds vs the Total row (each cell rounded)

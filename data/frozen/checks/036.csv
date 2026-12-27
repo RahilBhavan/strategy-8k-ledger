@@ -1,0 +1,17 @@
+period_end,accession,check,status,stated,recomputed,diff,tolerance,note
+2026-11-22,0001193125-26-470961,pref_buyback_roll,OK,1120000000,1120400000,-400000,5050000,remaining authorization vs prior remaining + stated increase - preferred buybacks this period
+2026-11-22,0001193125-26-470961,atm_total,OK,176700000,176700000,0,250000,sum of per-instrument net proceeds vs the Total row (each cell rounded)
+2026-11-29,0001193125-26-480940,roll,OK,852500,852500,0,0,
+2026-11-29,0001193125-26-480940,continuity,OK,1,1,0,0,days from previous period end to this period start
+2026-11-29,0001193125-26-480940,avg_cost_basis,OK,75424,75425.2,-1.2,6.9,"stated avg cost vs aggregate purchase price / BTC held; tolerance = half the last printed digit of the aggregate / BTC held, plus $1 for the rounded average"
+2026-11-29,0001193125-26-480940,avg_purchase_price,OK,59842,59832.6,9.4,67.9,"tolerance = half the last printed digit of the aggregate / BTC, + rounding of the BTC count, + $1"
+2026-11-29,0001193125-26-480940,cost_basis_roll,OK,64300000000,64301500000,-1500000,10050000,
+2026-11-29,0001193125-26-480940,pref_buyback_roll,OK,893300000,892900000,400000,5050000,remaining authorization vs prior remaining + stated increase - preferred buybacks this period
+2026-11-29,0001193125-26-480940,atm_total,OK,22800000,22800000,0,250000,sum of per-instrument net proceeds vs the Total row (each cell rounded)
+2026-12-06,0001193125-26-488929,roll,OK,853000,853000,0,0,
+2026-12-06,0001193125-26-488929,continuity,OK,1,1,0,0,days from previous period end to this period start
+2026-12-06,0001193125-26-488929,avg_cost_basis,OK,75409,75404.5,4.5,6.9,"stated avg cost vs aggregate purchase price / BTC held; tolerance = half the last printed digit of the aggregate / BTC held, plus $1 for the rounded average"
+2026-12-06,0001193125-26-488929,avg_purchase_price,OK,48270,48200,70,149.3,"tolerance = half the last printed digit of the aggregate / BTC, + rounding of the BTC count, + $1"
+2026-12-06,0001193125-26-488929,cost_basis_roll,OK,64320000000,64324100000,-4100000,10050000,
+2026-12-06,0001193125-26-488929,pref_buyback_roll,OK,600600000,600600000,0,100000,remaining authorization vs prior remaining + stated increase - preferred buybacks this period
+2026-12-06,0001193125-26-488929,atm_total,OK,319700000,319700000,0,250000,sum of per-instrument net proceeds vs the Total row (each cell rounded)

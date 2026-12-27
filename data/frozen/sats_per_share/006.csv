@@ -1,0 +1,6 @@
+period_end,btc_held,basic_shares_est,anchor_as_of,anchor_url,mstr_atm_shares_since_anchor,mstr_buyback_shares_since_anchor,sats_per_basic_share,method
+2026-11-22,851305,429597223,2026-10-25,https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm,7242616,0,198163.52,model: cover-page basic count + weekly MSTR ATM shares - MSTR buybacks
+2026-11-29,852500,429851367,2026-10-25,https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm,7496760,0,198324.37,model: cover-page basic count + weekly MSTR ATM shares - MSTR buybacks
+2026-12-06,853000,434222738,2026-10-25,https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm,11868131,0,196442.96,model: cover-page basic count + weekly MSTR ATM shares - MSTR buybacks
+2026-12-13,853500,439771111,2026-10-25,https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm,17416504,0,194078.23,model: cover-page basic count + weekly MSTR ATM shares - MSTR buybacks
+2026-12-20,855000,450704573,2026-10-25,https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm,28349966,0,189702.98,model: cover-page basic count + weekly MSTR ATM shares - MSTR buybacks
